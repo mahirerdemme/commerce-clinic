@@ -1,0 +1,61 @@
+{
+ "subject": "Arabam.com reklamına durdurma, Search Console'a yapay zekâ tıklamaları",
+ "preheader": "Bu hafta 5 gelişme ve markalar için anlamı.",
+ "date": "1 Aralık 2026",
+ "issue": 14,
+ "items": [
+  {
+   "tag": "Yasal",
+   "title": "Reklam Kurulu, Arabam.com'un \"90 dakikada sat\" reklamını durdurdu",
+   "summary": "Reklam Kurulu, \"1 dakikada teklif al, 90 dakikada trink sat\" vaadinin satışın tamamının 90 dakikada biteceği beklentisi yarattığına karar verdi. Sürenin hangi aşamada başladığı, hangi koşullarda geçerli olduğu ve istisnalar açıkça yazılmadığı için reklamlar yanıltıcı bulunarak durduruldu.",
+   "takeaway": "\"Aynı gün kargo\", \"2 saatte teslim\" gibi süre vaatlerinde sürenin ne zaman başladığını ve hangi koşullarda geçerli olduğunu reklamın içinde açıkça belirtin.",
+   "url": "https://www.marketingturkiye.com.tr/haberler/arabam-comun-90-dakikada-arac-satisi-reklamina-reklam-kurulundan-durdurma-karari/",
+   "source": "Marketing Türkiye"
+  },
+  {
+   "tag": "Ölçüm",
+   "title": "Search Console'un yapay zekâ raporuna tıklama verisi gelecek",
+   "summary": "Search Engine Roundtable'ın isimsiz kaynağına göre Google, önümüzdeki haftalarda Search Console'daki üretken yapay zekâ özellikleri raporuna tıklama verisi ekleyecek. Rapor şu an yalnız gösterim, sayfa, ülke, cihaz ve tarih verisi sunuyor.",
+   "takeaway": "Tıklama verisi gelene kadar AI Overviews ve AI Mode'da hangi sayfalarınızın göründüğünü şimdiden izlemeye başlayın; karşılaştırma için bir başlangıç noktanız olsun.",
+   "url": "https://www.seroundtable.com/google-search-console-to-add-click-data-for-generative-al-features-report-42639.html",
+   "source": "Search Engine Roundtable"
+  },
+  {
+   "tag": "Kargo",
+   "title": "Black Friday'de perakendeciler marj için mağazadan teslime yöneldi",
+   "summary": "Salesforce'a göre perakendeciler marjı korumak için ücretsiz kargoyu sınırlayıp alışverişçileri \"online al, mağazadan teslim al\" seçeneğine yönlendirdi; bu siparişler geçen yıla göre yüzde 11 arttı. Ücretsiz kargolu siparişlerin payı ise yüzde 41'de sabit kaldı.",
+   "takeaway": "Fiziksel noktanız ya da teslim noktası anlaşmanız varsa, kampanya dönemlerinde kargo maliyetini dengelemek için bu seçeneği ödeme sayfasında öne çıkarmayı düşünün.",
+   "url": "https://www.modernretail.co/operations/retailers-are-counting-on-bopis-to-save-their-holiday-margins/",
+   "source": "Modern Retail"
+  },
+  {
+   "tag": "Yapay zekâ",
+   "title": "Yapay zekâ ile alışverişten ilk dersler: yeni müşteri, değişken raf",
+   "summary": "Yazıda aktarılan bir analize göre yapay zekâ asistanlarından gelen siparişlerin yaklaşık yüzde 90'ı ilk kez alışveriş yapan müşterilerden geliyor. Başka bir incelemede, birkaç gün arayla yapılan tekrar testlerde ilk önerilen marka yüzde 55 oranında değişti.",
+   "takeaway": "Yapay zekâ asistanlarındaki görünürlüğü tek bir sıralama gibi değil, ne sıklıkla önerildiğiniz üzerinden düzenli olarak takip edin.",
+   "url": "https://www.practicalecommerce.com/lessons-from-ai-shopping-thus-far",
+   "source": "Practical Ecommerce"
+  },
+  {
+   "tag": "Sosyal ticaret",
+   "title": "TikTok Shop'ta Black Friday: güzellik önde, ev aletleri yükselişte",
+   "summary": "TikTok Shop satışlarını izleyen Charm'a göre ABD'de tatil alışverişinde güzellik ve kişisel bakım kategorisi öndeydi. Black Friday'de en büyük artış, günlük kasım ortalamasının yaklaşık beş katına çıkan ev aletlerinde görüldü.",
+   "takeaway": "Kullanımı gösterilebilen ürünleriniz varsa canlı yayın ve önce-sonra içerikleriyle sosyal ticaret kanallarını küçük bir testle denemeyi değerlendirin.",
+   "url": "https://www.modernretail.co/marketing/tiktok-shop-shines-during-the-black-friday-weekend/",
+   "source": "Modern Retail"
+  }
+ ],
+ "briefs": [
+  { "title": "Ticimax, altyapısındaki mağazaların siparişlerini canlı haritada herkese açtı", "url": "https://www.marketingturkiye.com.tr/haberler/81-ilin-online-alisverisi-canli-haritada/", "source": "Marketing Türkiye" },
+  { "title": "Yapay zekâ yanıtlarında hazır giyimde en yüksek itibar skoru LC Waikiki'nin", "url": "https://www.marketingturkiye.com.tr/haberler/arastirma/hazir-giyimde-yapay-zekanin-itibar-lideri-lc-waikiki-oldu/", "source": "Marketing Türkiye" },
+  { "title": "Google: Search Console'daki 404 hatalarının çoğu düzeltilmek zorunda değil", "url": "https://www.seroundtable.com/google-404-and-sitemaps-docs-42634.html", "source": "Search Engine Roundtable" },
+  { "title": "Bing AI Mode'da reklamlar organik sonuçlardan daha zor ayırt ediliyor", "url": "https://www.seroundtable.com/bing-ai-mode-ads-differentiate-42625.html", "source": "Search Engine Roundtable" }
+ ],
+ "cta": {
+  "eyebrow": "Ücretsiz rehber",
+  "title": "E-ticaret altyapısı değiştirirken 12 adımlık rehber",
+  "text": "78 maddelik kontrol listesi, ekibinizle birlikte.",
+  "label": "Rehberi al",
+  "url": "/rehber/e-ticaret-altyapi-gecisi"
+ }
+}

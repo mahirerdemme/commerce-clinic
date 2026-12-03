@@ -13,6 +13,7 @@ export const BLOG_YAYIN: Record<string, string> = {
   "/blog/yeni-reklam-kanalinda-butce-nasil-test-edilir": "2026-11-17T07:00:00+03:00",
   "/blog/cyber-monday-oncesi-sepet-ve-odeme-kontrolu": "2026-11-30T07:00:00+03:00",
   "/blog/kampanya-sonucu-ciroyla-degil-karla-okunur": "2026-12-01T07:00:00+03:00",
+  "/blog/indirim-reklaminda-10-gun-kurali": "2026-12-03T07:00:00+03:00",
 };
 
 export function yayinda(route: string, simdi = Date.now()): boolean {

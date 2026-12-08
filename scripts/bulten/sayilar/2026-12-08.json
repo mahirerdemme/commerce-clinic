@@ -1,0 +1,61 @@
+{
+ "subject": "iyzico: Kasımda işlem hacmi yüzde 59 arttı, AI raporuna tıklama geldi",
+ "preheader": "Bu hafta 5 gelişme ve markalar için anlamı.",
+ "date": "8 Aralık 2026",
+ "issue": 16,
+ "items": [
+  {
+   "tag": "Ödeme",
+   "title": "iyzico: Kasımda günlük ortalama online işlem 1,06 milyona çıktı",
+   "summary": "iyzico'nun Kasım 2026 verilerine göre Sanal POS'taki başarılı işlem sayısı geçen yıla göre yüzde 43,7, işlem hacmi yüzde 59 arttı; ayın en yoğun günü Black Friday kampanyalarının başladığı 26 Kasım oldu. Kampanya günlerinde kredi kartıyla yapılan yaklaşık her beş alışverişten biri taksitliydi.",
+   "takeaway": "Kampanya dönemlerinde taksit seçeneklerinin ödeme sayfasında açıkça görünmesini ve ödeme altyapınızın yoğun günlerin yüküne hazır olmasını kontrol edin.",
+   "url": "https://www.marketingturkiye.com.tr/haberler/kasimda-online-alisverisin-gunluk-ortalamasi-106-milyon-isleme-ulasti/",
+   "source": "Marketing Türkiye"
+  },
+  {
+   "tag": "Ölçüm",
+   "title": "Search Console'un yapay zekâ raporunda artık tıklamalar da görünüyor",
+   "summary": "Google, Search Console'daki \"Generative AI\" raporuna tıklama verisi ekledi; rapor AI Overviews ve AI Mode'u ayırmadan birlikte gösteriyor. Raporda Google Lens gibi görselle yapılan aramalar için ayrı bir filtre de bulunuyor.",
+   "takeaway": "Yapay zekâ özetlerinden ortalamanın üzerinde tıklama alan sayfalarınızı belirleyin ve bu sayfaların özetlerde nasıl gösterildiğine bakın.",
+   "url": "https://www.practicalecommerce.com/track-google-ai-traffic-to-your-store",
+   "source": "Practical Ecommerce"
+  },
+  {
+   "tag": "Fiyat",
+   "title": "Merchant Center'da fiyat ve promosyon verisi tek ekranda toplandı",
+   "summary": "Google Merchant Center'a, fiyat stratejisinin Google'daki performansını tek panelde gösteren Unified Pricing View eklendi. İndirimli fiyat, promosyon, fiyat değişikliği ve otomatik indirimlerden gelen tıklamalar artık ayrı raporlar arasında gezinmeden görülebiliyor.",
+   "takeaway": "Merchant Center kullanıyorsanız Analytics altındaki bu ekrandan hangi indirim ve promosyonların ürün sayfanıza gerçekten trafik getirdiğini karşılaştırın.",
+   "url": "https://www.seroundtable.com/google-merchant-center-unified-pricing-view-42706.html",
+   "source": "Search Engine Roundtable"
+  },
+  {
+   "tag": "Tüketici",
+   "title": "NielsenIQ: Türkiye'de tüketici orta segmentten uzaklaşıyor",
+   "summary": "NielsenIQ'nun araştırmasına göre Türkiye'de katılımcıların yüzde 59'u, daha ucuz ve premium seçenekler varken orta fiyatlı ürünü seçmek için açık bir neden arıyor; hızlı tüketimde payını artıran tek segment premium oldu. Türkiye'de tüketicilerin yüzde 67'si yapay zekâ araçlarının alışverişlerini en azından zaman zaman etkilediğini söylüyor.",
+   "takeaway": "Orta fiyat bandındaki ürünlerinizde, müşterinin o ürünü neden seçmesi gerektiğini ürün sayfasında açıkça anlatın.",
+   "url": "https://www.marketingturkiye.com.tr/haberler/arastirma/ekonomik-baski-tuketiciyi-iki-uca-savurdu-premium-yukseliyor-orta-segment-eriyor/",
+   "source": "Marketing Türkiye"
+  },
+  {
+   "tag": "Yapay zekâ",
+   "title": "Yapay zekâ ajanıyla alışverişte \"onay\" sorusu: itiraz kimin sorunu?",
+   "summary": "Gerçek bir müşteri adına geçerli kartla alışveriş yapan bir yapay zekâ ajanı, müşterinin talimatına uymayan bir ürünü yine de satın alabilir. Yazıya göre bu tür bir itirazda sorumluluğun satıcıda mı yoksa ajan sağlayıcısında mı olduğu henüz netleşmiş değil.",
+   "takeaway": "Ajanlardan gelen siparişler arttıkça, iade ve ters ibraz süreçlerinizde hangi kayıtları tutabileceğinizi şimdiden gözden geçirin.",
+   "url": "https://www.practicalecommerce.com/ai-agents-blur-ecommerce-authorization",
+   "source": "Practical Ecommerce"
+  }
+ ],
+ "briefs": [
+  { "title": "Search Console: Marka sorgusu filtresinde 5 Aralık'tan itibaren düşüş görülebilir", "url": "https://www.seroundtable.com/google-search-console-improvements-in-branded-query-classification-42704.html", "source": "Search Engine Roundtable" },
+  { "title": "Google'ın iş ilanı, Gemini uygulamasına reklam getirmeye hazırlandığını gösteriyor", "url": "https://www.seroundtable.com/google-ads-to-gemini-42692.html", "source": "Search Engine Roundtable" },
+  { "title": "ABD'de giyim markaları Black Friday'de fazla stok nedeniyle indirimleri derinleştirdi", "url": "https://www.retaildive.com/news/black-friday-cyber-monday-apparel-retailers-deep-discounting-drives-sales/876491/", "source": "Retail Dive" },
+  { "title": "Kurucular, kampanya kalabalığında müşterilere kişisel e-posta gönderiyor", "url": "https://www.modernretail.co/marketing/founders-personal-emails-customer-inboxes-holiday-promos/", "source": "Modern Retail" }
+ ],
+ "cta": {
+  "eyebrow": "Ücretsiz rehber",
+  "title": "E-ticaret altyapısı değiştirirken 12 adımlık rehber",
+  "text": "78 maddelik kontrol listesi, ekibinizle birlikte.",
+  "label": "Rehberi al",
+  "url": "/rehber/e-ticaret-altyapi-gecisi"
+ }
+}

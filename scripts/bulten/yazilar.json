@@ -91,5 +91,54 @@
   "onizleme": "Shopify'a kapsamlı bir bakış: ne işe yarar, Türkiye'de nelere dikkat edilir, Haziran ve Kasım güncellemeleri.",
   "summary": "Shopify nedir, hangi işleri yapabilirsiniz, Türkiye'de ödeme, fatura ve kargo tarafında nelere dikkat etmelisiniz? Haziran ve Kasım 2026 güncellemeleriyle birlikte kime uyduğu ve geçmeden önceki kontrol listesi.",
   "oncelik": true
+ },
+ {
+  "slug": "yapay-zeka-ajanlari-tatil-sezonu-sonuclari",
+  "tarih": "2026-12-17",
+  "tag": "Analiz",
+  "title": "Yapay zekâ ajanları bu sezon ne kadar satış yaptı?",
+  "konu": "Yapay zekâ ajanları bu sezon ne kadar satış yaptı?",
+  "onizleme": "Trafik hızla arttı, ajanların kendi verdiği sipariş ise yüzde birin altında kaldı.",
+  "summary": "Yapay zekâ alışverişin araştırma kısmına hızla girdi, satın alma kısmına ise henüz neredeyse hiç girmedi. Adyen, Bain ve Forter'ın rakamları, büyük perakendecilerin ajanlara karşı iki farklı tavrı ve Türkiye'deki bir marka için dört adım.",
+  "oncelik": true
+ },
+ {
+  "slug": "yilbasi-oncesi-e-ticaret-kontrolu",
+  "tarih": "2026-12-22",
+  "tag": "Analiz",
+  "title": "Yılbaşına kadar sitenizde bakmanız gereken 5 şey",
+  "konu": "Yılbaşına kadar sitenizde bakmanız gereken 5 şey",
+  "onizleme": "Son sipariş tarihi, stok, 10 gün kuralı, hediye seçenekleri, tatilde destek.",
+  "summary": "Yılbaşı haftasında gelen siparişlerin çoğu hediye ve müşteri ürünün zamanında gelip gelmeyeceğini de satın alıyor. Son sipariş tarihinden yılbaşı indiriminde 10 gün kuralına, yarım saatlik bir kontrol listesi.",
+  "oncelik": true
+ },
+ {
+  "slug": "yapay-zeka-is-ajanlari-e-ticaret",
+  "tarih": "2026-12-29",
+  "tag": "Strateji",
+  "title": "Yapay zekâ iş ajanı e-ticarette ne yapar, ne yapamaz?",
+  "konu": "Yapay zekâ iş ajanı e-ticarette ne yapar, ne yapamaz?",
+  "onizleme": "Claude Duet gibi ajanlar işi kendisi başlatıyor. Hangi iş verilir, hangisi verilmez?",
+  "summary": "E-postanızı, takviminizi ve mağazanızı izleyip işi kendisi başlatan yapay zekâ iş ajanları bu yıl çıktı. Bir e-ticaret işletmesinde neye verilebileceği, neyin verilmemesi gerektiği ve nasıl başlanacağı.",
+  "oncelik": true
+ },
+ {
+  "slug": "ocak-e-ticarette-duzeltme-zamani",
+  "tarih": "2027-01-05",
+  "tag": "Strateji",
+  "title": "Ocak neden sitenizi düzeltmek için en doğru ay?",
+  "konu": "Ocak neden sitenizi düzeltmek için en doğru ay?",
+  "onizleme": "Kampanya sezonu bitti. Sonucu okuyun, biriken sorunları düzeltin, altyapı kararını verin.",
+  "summary": "Kampanya sezonu boyunca \"sonra bakarız\" denen işler birikir. Ocak o \"sonra\"dır: aralığın sonucunu okumak, biriken sorunları sırayla düzeltmek ve altyapı kararını vermek için üç adım."
+ },
+ {
+  "slug": "urununuz-yapay-zeka-cevaplarinda-cikiyor-mu",
+  "tarih": "2027-01-12",
+  "tag": "Analiz",
+  "title": "Ürününüz yapay zekâ cevaplarında çıkıyor mu? 15 dakikalık kontrol",
+  "konu": "Ürününüz yapay zekâ cevaplarında çıkıyor mu?",
+  "onizleme": "Müşteri gibi sorun, kapıyı kontrol edin, ürün sayfasına bakın.",
+  "summary": "ChatGPT, Gemini, Claude ve Perplexity ürününüzü öneriyor mu? Müşteri gibi sormak, yapay zekâ tarayıcılarını farkında olmadan engelleyip engellemediğinize bakmak ve ürün sayfasını kontrol etmek: üç adımda 15 dakika.",
+  "oncelik": true
  }
 ]

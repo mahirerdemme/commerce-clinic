@@ -14,6 +14,11 @@ export const BLOG_YAYIN: Record<string, string> = {
   "/blog/cyber-monday-oncesi-sepet-ve-odeme-kontrolu": "2026-11-30T07:00:00+03:00",
   "/blog/kampanya-sonucu-ciroyla-degil-karla-okunur": "2026-12-01T07:00:00+03:00",
   "/blog/indirim-reklaminda-10-gun-kurali": "2026-12-03T07:00:00+03:00",
+  "/blog/yapay-zeka-ajanlari-tatil-sezonu-sonuclari": "2026-12-17T07:00:00+03:00",
+  "/blog/yilbasi-oncesi-e-ticaret-kontrolu": "2026-12-22T07:00:00+03:00",
+  "/blog/yapay-zeka-is-ajanlari-e-ticaret": "2026-12-29T07:00:00+03:00",
+  "/blog/ocak-e-ticarette-duzeltme-zamani": "2027-01-05T07:00:00+03:00",
+  "/blog/urununuz-yapay-zeka-cevaplarinda-cikiyor-mu": "2027-01-12T07:00:00+03:00",
 };
 
 export function yayinda(route: string, simdi = Date.now()): boolean {

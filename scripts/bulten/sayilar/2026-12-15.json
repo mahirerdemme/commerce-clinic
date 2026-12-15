@@ -1,0 +1,61 @@
+{
+ "subject": "n11'de kışlık satışlar arttı, Merchant Center görselleri iyileştirecek",
+ "preheader": "Bu hafta 5 gelişme ve markalar için anlamı.",
+ "date": "15 Aralık 2026",
+ "issue": 18,
+ "items": [
+  {
+   "tag": "Tüketici",
+   "title": "n11: Soğuk havayla yağmurluk satışları yüzde 128 arttı",
+   "summary": "n11'in son 10 güne ait verilerine göre yağmurluk satışları yüzde 128, çift kişilik battaniye yüzde 141, erkek aksesuarı yüzde 84 arttı. \"Yağmur\", \"kaban\" ve \"mont\" aramalarının hacmi de yüzde 30 yükseldi.",
+   "takeaway": "Kışlık ürünlerinizin stok, görsel ve kampanya alanlarını havaya göre öne çıkarmayı değerlendirin; talep hava değişimiyle hızla yön değiştirebiliyor.",
+   "url": "https://www.marketingturkiye.com.tr/haberler/soguk-hava-alisverisi-hizlandirdi-kislik-urun-satislari-yukseliste/",
+   "source": "Marketing Türkiye"
+  },
+  {
+   "tag": "Reklam",
+   "title": "Merchant Center, düşük çözünürlüklü görselleri kendisi iyileştirecek",
+   "summary": "Google, bazı Merchant Center hesaplarında uygun düşük çözünürlüklü görseller için otomatik iyileştirmeyi 14 Ocak 2027'de açacak; ürünlerin Google ve YouTube'da görünmesi için görsellerin en az 500 × 500 piksel olması gerekiyor. Otomatik iyileştirilemeyen görsellerin 31 Ocak 2027'ye kadar elle güncellenmesi isteniyor.",
+   "takeaway": "Ürün görsellerinizin boyutlarını şimdiden kontrol edin ve hesabınızdaki otomasyon ayarının açık mı kapalı mı olmasını istediğinize karar verin.",
+   "url": "https://www.seroundtable.com/google-merchant-center-automatic-image-improvements-42761.html",
+   "source": "Search Engine Roundtable"
+  },
+  {
+   "tag": "Ödeme",
+   "title": "Google, YouTube reklamlarından doğrudan satın almayı açıyor",
+   "summary": "Google, Universal Commerce Protocol (UCP) güncellemesiyle ABD'de YouTube'un mobil ve TV uygulamalarında, reklamdaki ürünün Google Pay ile birkaç adımda satın alınmasını genel kullanıma açıyor. Reklamlar, ürünleri satıcıların Merchant Center akışlarından gösteriyor.",
+   "takeaway": "Şimdilik ABD'de olsa da reklamdan doğrudan satışın temelinde Merchant Center akışı var; ürün, stok ve fiyat verinizin güncel olmasına önem verin.",
+   "url": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
+   "source": "TechCrunch"
+  },
+  {
+   "tag": "E-posta",
+   "title": "Pazarlama e-postalarını artık önce yapay zekâ asistanları okuyor",
+   "summary": "Gmail'in AI Inbox'ı gibi asistanlar e-postayı okuyup teklifi çıkarabiliyor ya da mesajı hiç göstermeyebiliyor; Cordial'ın testinde dört ajandan ikisi yalnız banner görselinde yer alan teklifi kaçırdı. Bu durum açılma ve tıklama oranlarını da daha zor yorumlanır hâle getirebilir.",
+   "takeaway": "Teklifi konu satırında ve gövde metninde açıkça yazın, görsellere anlamlı alt metin ekleyin; yalnız görselde duran kampanya gözden kaçabilir.",
+   "url": "https://www.practicalecommerce.com/email-marketing-faces-an-ai-gatekeeper",
+   "source": "Practical Ecommerce"
+  },
+  {
+   "tag": "Yasal",
+   "title": "ABD'de zor iptal edilen abonelik için 27,5 milyon dolarlık uzlaşma",
+   "summary": "FTC ve beş eyalet, Rocket Money'nin abonelik iptalini 15 ekrana varan bir sürece bağladığını ve tasarruf vaadini abarttığını öne sürdü; şirket 27,5 milyon dolar ödemeyi kabul etti. Uzlaşmaya göre iptal kolaylaştırılacak ve ücret almadan önce bilgilendirilmiş onay alınacak.",
+   "takeaway": "Abonelik ya da üyelik satıyorsanız iptalin, kaydolmak kadar kolay olup olmadığını ve ödeme öncesi koşulların açıkça gösterildiğini kontrol edin.",
+   "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
+   "source": "TechCrunch"
+  }
+ ],
+ "briefs": [
+  { "title": "Search Console API'ye üretken yapay zekâ performans verisi eklendi", "url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms", "source": "Google Search Central" },
+  { "title": "Alışveriş ajanları çoğaldıkça e-ticarette iyi ve kötü botu ayırmak zorlaşıyor", "url": "https://www.practicalecommerce.com/ecommerces-bot-traffic-dilemma", "source": "Practical Ecommerce" },
+  { "title": "ABD'de yılbaşı harcamalarını düşük gelirli alışverişçiler ve Z kuşağı taşıyor", "url": "https://www.retaildive.com/news/holiday-retail-spending-grows-lower-income-shoppers/877219/", "source": "Retail Dive" },
+  { "title": "Google'dan John Mueller: Her sayfaya LLM yorumu eklemek içeriği faydalı yapmıyor", "url": "https://www.seroundtable.com/google-programmatic-content-42749.html", "source": "Search Engine Roundtable" }
+ ],
+ "cta": {
+  "eyebrow": "Ücretsiz rehber",
+  "title": "E-ticaret altyapısı değiştirirken 12 adımlık rehber",
+  "text": "78 maddelik kontrol listesi, ekibinizle birlikte.",
+  "label": "Rehberi al",
+  "url": "/rehber/e-ticaret-altyapi-gecisi"
+ }
+}

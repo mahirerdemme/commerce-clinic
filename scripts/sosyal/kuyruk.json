@@ -344,7 +344,7 @@
   {
     "post": "post-24-son-siparis",
     "zaman": "2026-12-16T09:00:00.000Z",
-    "durum": "bekliyor",
+    "durum": "hata",
     "gorseller": [
       "/sosyal/post-24-son-siparis/slayt-1.jpg",
       "/sosyal/post-24-son-siparis/slayt-2.jpg",
@@ -352,7 +352,8 @@
       "/sosyal/post-24-son-siparis/slayt-4.jpg",
       "/sosyal/post-24-son-siparis/slayt-5.jpg"
     ],
-    "altyazi": "Yılbaşına iki hafta var. Bu günlerde gelen siparişlerin çoğu hediye ve müşterinin ilk sorusu aynı: yılbaşından önce gelir mi?\n\nCevabı sitede bulamazsa ya sorar ya da başka yerden alır. Son sipariş tarihinizi ana sayfada, ürün sayfasında ve sepette aynı cümleyle yazın. Tarih geçince de mesajı değiştirmeyi unutmayın.\n\nDaha fazlası için thecommerceclinic.com"
+    "altyazi": "Yılbaşına iki hafta var. Bu günlerde gelen siparişlerin çoğu hediye ve müşterinin ilk sorusu aynı: yılbaşından önce gelir mi?\n\nCevabı sitede bulamazsa ya sorar ya da başka yerden alır. Son sipariş tarihinizi ana sayfada, ürün sayfasında ve sepette aynı cümleyle yazın. Tarih geçince de mesajı değiştirmeyi unutmayın.\n\nDaha fazlası için thecommerceclinic.com",
+    "hata": "me: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
   },
   {
     "post": "post-28-is-ajanlari",

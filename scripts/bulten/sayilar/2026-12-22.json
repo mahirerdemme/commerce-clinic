@@ -1,0 +1,60 @@
+{
+ "subject": "Yılbaşında 10 kişiden 7'si fiyat kıyaslıyor; Google'ın silinen yazısı",
+ "preheader": "Bu hafta 5 gelişme ve markalar için anlamı.",
+ "date": "22 Aralık 2026",
+ "issue": 20,
+ "items": [
+  {
+   "tag": "Tüketici",
+   "title": "Yılbaşında her 10 kişiden 7'si fiyat ve kampanya karşılaştırıyor",
+   "summary": "TeklifimGelsin'in araştırmasına göre katılımcıların yüzde 71'i alışverişten önce fiyat ve kampanyaları karşılaştırıyor, yüzde 58'i hediyesini internetten almayı planlıyor. Fiyat-performans dengesini önemseyenlerin oranı geçen yılki yüzde 76'dan yüzde 89'a çıkmış; en çok tercih edilen hediye grubu yüzde 72,5 ile giyim ve aksesuar.",
+   "takeaway": "Yılbaşı kampanyalarınızda fiyatı, taksit ve nakit iade gibi avantajları ürün sayfasında net gösterin; müşteri karar vermeden önce sizi başka sitelerle kıyaslıyor olabilir.",
+   "url": "https://www.marketingturkiye.com.tr/haberler/yilbasi-alisverisinde-her-10-kisiden-7si-fiyat-ve-kampanyalari-karsilastiriyor/",
+   "source": "Marketing Türkiye"
+  },
+  {
+   "tag": "Arama",
+   "title": "Google'ın silinen yazısı: Yapay zekâ aramasında tıklama azalıyor",
+   "summary": "Google Cloud blogundaki bir yazı, yapay zekâ yanıt motorlarının sayfaları özetleyip tek cevap verdiğini ve çok daha az kişinin kaynağa tıkladığını yazdı. Google yazıyı kaldırdı; açıklamasında yazının fazla geniş çerçevelendiğini, Search'ün resmi tavsiyesini yansıtmadığını ve aramanın sitelere önemli trafik getirdiğini söyledi.",
+   "takeaway": "Yapay zekâ özetlerinin trafiğinize etkisini kendi verinizle izleyin ve ürün sayfalarınızın içeriğinin botlar tarafından okunabilir olduğundan emin olun.",
+   "url": "https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html",
+   "source": "Search Engine Roundtable"
+  },
+  {
+   "tag": "Reklam",
+   "title": "OpenAI, ChatGPT'de reklam gösterilmeyecek konuları netleştirdi",
+   "summary": "OpenAI reklam politikasını güncelledi: Hassas sağlık, hukuk ve finans konularına odaklanan sohbetlerin yanında reklam gösterilmeyecek; vergi beyannamesi gibi rutin sorular yine uygun olabilecek. Alkol, kumar ve tütün, cinsel içerik ve tartışmalı sosyal konular da reklam gösterilmeyen alanlar arasında sayıldı.",
+   "takeaway": "ChatGPT reklamlarını düşünüyorsanız, ürün kategorinizin bu kısıtlı alanlara girip girmediğini baştan kontrol edin.",
+   "url": "https://www.seroundtable.com/openai-ad-policy-no-ads-sensitive-health-legal-or-financial-issues-42817.html",
+   "source": "Search Engine Roundtable"
+  },
+  {
+   "tag": "Ölçüm",
+   "title": "Google Analytics Ask Advisor artık Google Trends verisini kullanıyor",
+   "summary": "Google Analytics'in sohbet asistanı Ask Advisor, Google Trends'teki arama ilgisi metriklerini sohbete getiriyor. Örneğin organik trafikteki düşüşün kategorideki genel arama ilgisinin azalmasından kaynaklanıp kaynaklanmadığı sorulabiliyor.",
+   "takeaway": "Trafik düştüğünde önce sorunun sitenizde mi yoksa kategorideki talepte mi olduğunu ayırın; bu tür karşılaştırmalar yanlış teşhisi önleyebilir.",
+   "url": "https://www.seroundtable.com/google-trends-now-in-ask-advisor-42814.html",
+   "source": "Search Engine Roundtable"
+  },
+  {
+   "tag": "İade",
+   "title": "Yılbaşı iadelerini zarar değil stok olarak görmek",
+   "summary": "NRF ve ReturnPro araştırmasına göre ABD'de büyük perakendeciler yılbaşı siparişlerinin yaklaşık yüzde 19'unun iade edilmesini bekliyor; tüketicilerin onda sekizi iade ya da yenilenmiş ürün almaya açık. Yazı, küçük mağazalara iade ürünleri ayrı bir \"açık kutu\" kategorisinde, durumunu açıkça belirterek satmayı öneriyor.",
+   "takeaway": "Yılbaşı sonrası gelen iadeleri hızlıca ayırın; satılabilir olanları durumunu dürüstçe yazarak indirimli satmak, toptan elden çıkarmaktan daha fazla gelir getirebilir.",
+   "url": "https://www.practicalecommerce.com/recover-revenue-from-christmas-returns",
+   "source": "Practical Ecommerce"
+  }
+ ],
+ "briefs": [
+  { "title": "Google, Commerce Audiences politikasını 18 Ocak 2027'de ayrı bir politika olarak güncelliyor", "url": "https://www.seroundtable.com/commerce-audiences-policy-update-42800.html", "source": "Search Engine Roundtable" },
+  { "title": "Google İşletme Profili: Alkol gibi yaş sınırlı ürün satan işletmeler fiziksel mağaza göstermeli", "url": "https://www.seroundtable.com/google-age-restricted-businesses-require-storefronts-42797.html", "source": "Search Engine Roundtable" },
+  { "title": "Search Console'daki 404'ler spam bağlantılardan süzülüyor; Mueller trafik alanlara odaklanmayı öneriyor", "url": "https://www.seroundtable.com/google-search-console-filters-out-spammy-404-pages-42795.html", "source": "Search Engine Roundtable" }
+ ],
+ "cta": {
+  "eyebrow": "Ücretsiz rehber",
+  "title": "E-ticaret altyapısı değiştirirken 12 adımlık rehber",
+  "text": "78 maddelik kontrol listesi, ekibinizle birlikte.",
+  "label": "Rehberi al",
+  "url": "/rehber/e-ticaret-altyapi-gecisi"
+ }
+}

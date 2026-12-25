@@ -1,0 +1,24 @@
+{
+  "kind": "yazi",
+  "subject": "Yılbaşına kadar sitenizde bakmanız gereken 5 şey",
+  "preheader": "Son sipariş tarihi, stok, 10 gün kuralı, hediye seçenekleri, tatilde destek.",
+  "date": "25 Aralık 2026",
+  "issue": 21,
+  "items": [
+    {
+      "tag": "Analiz",
+      "title": "Yılbaşına kadar sitenizde bakmanız gereken 5 şey",
+      "summary": "Yılbaşı haftasında gelen siparişlerin çoğu hediye ve müşteri ürünün zamanında gelip gelmeyeceğini de satın alıyor. Son sipariş tarihinden yılbaşı indiriminde 10 gün kuralına, yarım saatlik bir kontrol listesi.",
+      "url": "https://thecommerceclinic.com/blog/yilbasi-oncesi-e-ticaret-kontrolu?utm_source=bulten&utm_medium=email&utm_campaign=yazi-yilbasi-oncesi-e-ticaret-kontrolu",
+      "source": "Commerce Notes",
+      "button": "Yazının devamı"
+    }
+  ],
+  "cta": {
+    "eyebrow": "Ücretsiz rehber",
+    "title": "E-ticaret altyapısı değiştirirken 12 adımlık rehber",
+    "text": "78 maddelik kontrol listesi, ekibinizle birlikte.",
+    "label": "Rehberi al",
+    "url": "/rehber/e-ticaret-altyapi-gecisi"
+  }
+}

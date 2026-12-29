@@ -1,0 +1,60 @@
+{
+ "subject": "Tüketici indirimi bekliyor; Amazon dış alışveriş ajanına kapı açtı",
+ "preheader": "Bu hafta 5 gelişme ve markalar için anlamı.",
+ "date": "29 Aralık 2026",
+ "issue": 22,
+ "items": [
+  {
+   "tag": "Fiyat",
+   "title": "Tüketicilerin yüzde 85'i fiyat düşecekse almayı erteliyor",
+   "summary": "Hopi Pulse'ın 1.072 kişiyle yaptığı araştırmaya göre katılımcıların yüzde 85'i fiyatın düşeceğini bilirse satın almayı erteliyor, yüzde 36'sı bir aydan uzun beklemeyi göze alıyor. Aynı bütçeyle yüzde 67'si daha az ama daha kaliteli ürünü seçiyor; sepetten vazgeçmenin başlıca nedeni yüzde 37 ile yüksek fiyat.",
+   "takeaway": "İndirim takviminizi öngörülebilir tutun ve indirime girmeyen ürünlerde kaliteyi, dayanıklılığı ürün sayfasında açıkça anlatın.",
+   "url": "https://www.marketingturkiye.com.tr/haberler/tuketici-fiyatin-dusmesini-bekliyor-beklentilerini-dusurmuyor/",
+   "source": "Marketing Türkiye"
+  },
+  {
+   "tag": "Yapay zekâ",
+   "title": "Amazon, dışarıdan bir yapay zekâ alışveriş asistanına kapı açtı",
+   "summary": "Amazon, ABD'deki Instinct kullanıcılarının asistan üzerinden Amazon ürünlerini bulabilmesi için Instinct ile ortaklık kurdu; ödeme ise Amazon'un kendi asistanı Alexa for Shopping üzerinden yapılıyor. Amazon daha önce Meta'nın Muse ajanının erişimini kesmiş, Perplexity'nin Comet ajanına da dava açmıştı.",
+   "takeaway": "Büyük oyuncular yapay zekâ ajanlarına kontrollü biçimde kapı açıyor; ürün bilgilerinizin bu asistanların okuyabileceği kadar eksiksiz ve düzenli olmasına dikkat edin.",
+   "url": "https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/",
+   "source": "Retail Dive"
+  },
+  {
+   "tag": "Tüketici",
+   "title": "Canva: Yapay zekâ izlenimi veren görseller markaya ilgiyi azaltıyor",
+   "summary": "Canva ve The Harris Poll'un yedi ülkede 2.827 kişiyle yaptığı araştırmaya göre katılımcıların yüzde 74'ü yapay zekâ üretimi izlenimi veren görsellerin markaya ilgisini azalttığını söylüyor. Yüzde 79'u insan dokunuşu taşıyan içeriklere daha çok ilgi duyuyor.",
+   "takeaway": "Yapay zekâyla ürettiğiniz ürün ve kampanya görsellerini yayına almadan önce marka kimliğine uygunluğunu ve doğallığını bir insan gözüyle kontrol edin.",
+   "url": "https://webrazzi.com/2026/12/28/canva-tuketicilerin-yuzde-74-u-yapay-zeka-uretimi-gorsellere-ilgi-gostermiyor/",
+   "source": "Webrazzi"
+  },
+  {
+   "tag": "Arama",
+   "title": "Noel öncesi Google İşletme Profili askıya almalarında artış bildirildi",
+   "summary": "23 Aralık civarında başlayan dalgada Google forumlarında birkaç gün içinde yaklaşık 200 askıya alma bildirimi paylaşıldı; Google henüz açıklama yapmadı. Bir ajansın gözlemine göre etkilenen profillerin ortak noktası ortak çalışma alanı, sanal ofis ya da paylaşımlı binadaki açık adresler.",
+   "takeaway": "Profiliniz askıya alındıysa telaşla düzenleme yapmayın ve yeni kayıt açmayın; şirket kaydı, fatura ve kira belgesi gibi kanıtları hazırlayıp itirazı öyle gönderin.",
+   "url": "https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html",
+   "source": "Search Engine Roundtable"
+  },
+  {
+   "tag": "Reklam",
+   "title": "Walmart, içerik üreticilerini reklam ağına bağlıyor",
+   "summary": "Walmart, Walmart Creator for Advertisers ile reklamverenlerin brifine göre içerik üreticilerine içerik hazırlatıp bunu Walmart'ın kitle verisiyle Meta ve TikTok'ta reklama dönüştürüyor. Pilot aşamadaki hizmet, kampanyaları çevrim içi ve mağaza satışlarıyla eşleştirerek ölçmeyi hedefliyor.",
+   "takeaway": "İçerik üretici işbirliklerinden çıkan içerikleri yalnız organik paylaşımda bırakmayın; reklamda da kullanabileceğiniz şekilde haklarını ve ölçümünü baştan planlayın.",
+   "url": "https://www.retaildive.com/news/walmart-weds-creator-network-connect-to-turn-social-content-into-ads/886454/",
+   "source": "Retail Dive"
+  }
+ ],
+ "briefs": [
+  { "title": "Google, AI Overviews ve AI Mode'daki takip sorusu kutusuna otomatik tamamlama ekledi", "url": "https://www.seroundtable.com/google-ai-overviews-and-ai-mode-autocomplete-42860.html", "source": "Search Engine Roundtable" },
+  { "title": "Hepsiburada 2026 kitap verileri: Dizi ve film uyarlamaları satışları katladı, siparişler en çok 21.00–23.00 arasında", "url": "https://www.marketingturkiye.com.tr/haberler/ekrandan-kitapliga-dizi-ve-film-uyarlamalari-kitap-satislarini-artirdi/", "source": "Marketing Türkiye" },
+  { "title": "ABD'li markalar tatil sezonunda genel indirim yerine SMS'e özel, kısa süreli ve kişiselleştirilmiş kampanyalara yöneldi", "url": "https://www.modernretail.co/marketing/brands-holiday-revenue-sms-flash-sales/", "source": "Modern Retail" }
+ ],
+ "cta": {
+  "eyebrow": "Ücretsiz rehber",
+  "title": "E-ticaret altyapısı değiştirirken 12 adımlık rehber",
+  "text": "78 maddelik kontrol listesi, ekibinizle birlikte.",
+  "label": "Rehberi al",
+  "url": "/rehber/e-ticaret-altyapi-gecisi"
+ }
+}
